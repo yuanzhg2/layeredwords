@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>Layered Words - Poster System</title>
+  <style>
+    html, body { margin:0; padding:0; overflow:hidden; }
+    canvas { display:block; }
+    #textInput {
+      position:absolute; top:-100px; left:-100px;
+      width:1px; height:1px; opacity:0;
+    }
+  </style>
+</head>
+<body>
+  <div id="instruction">
+  <div id="step1"></div>
+  <div id="step2"></div>
+  <div id="deleteHint"></div>
+</div>
+<style>
+
+  #instruction {
+    position: fixed;
+    top: 0px !important;
+    left: 20px;
+    font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+    font-size: 20px;
+    line-height: 0.6;
+    color: rgba(0, 0, 0, 0.85);
+    pointer-events: none;
+    opacity: 1;
+    z-index: 1000;
+    white-space: pre-wrap;
+    background: none;
+    box-shadow: none;
+    text-shadow: 0 0 0px rgba(0,0,0,0.5);
+  }
+
+  #deleteHint {
+    position: fixed;
+    top: 23px !important;
+    right: 30px;
+    font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+    font-size: 20px;
+    line-height: 0.6;
+    color: rgba(0, 0, 0, 0.85);
+    pointer-events: none;
+    opacity: 1;
+    z-index: 1000;
+    white-space: pre-wrap;
+    background: none;
+    box-shadow: none;
+    text-shadow: 0 0 0px rgba(0,0,0,0.5);
+  }
+  
+  #deleteHint {
+    transition: none;
+  }
+
+#deleteHint.stacked {
+  top: auto !important;
+  right: auto !important;
+  left: 20px;
+  position: fixed;
+  transform: translateY(28px); 
+}
+ 
+</style>
+</style>
+  <input id="textInput" autofocus />
+  <script src="libs/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
